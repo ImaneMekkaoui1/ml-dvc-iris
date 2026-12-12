@@ -1,4 +1,8 @@
 [core]
-    remote = localremote
+    remote = b2remote
 ['remote "localremote"']
     url = ../../dvc_storage
+['remote "b2remote"']
+    url = s3://mlops-dvc-imaneMekkaoui-2026/dvc-storage/iris
+    endpointurl = https://s3.eu-central-003.backblazeb2.com
+    region = eu-central-003
