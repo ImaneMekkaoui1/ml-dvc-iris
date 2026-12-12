@@ -1,14 +1,15 @@
-# Environnements Python
+# Environnements et caches Python
 .venv/
 venv/
 __pycache__/
 *.pyc
 
-# NE PAS ignorer .dvc/ en entier : .dvc/config (remotes, endpoint, region) doit etre versionne.
-# Le cache (.dvc/cache), les fichiers temporaires et .dvc/config.local (identifiants B2)
-# sont exclus par .dvc/.gitignore, cree par "dvc init".
-# Les fichiers de donnees suivis par DVC sont ignores par data/.gitignore (cree par "dvc add").
-
-models/
-metrics/
+# Rapport CML (régénéré à chaque exécution)
 reports/
+
+# NE PAS ignorer .dvc/ : .dvc/config, .dvc/.gitignore sont versionnés.
+# Les données et modèles suivis par DVC sont ignorés par les .gitignore
+# que DVC écrit lui-même dans data/ et models/.
+
+# Fichier d'identifiants pour docker run --env-file (jamais versionné)
+b2.env
